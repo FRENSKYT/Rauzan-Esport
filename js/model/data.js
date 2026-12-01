@@ -15,7 +15,7 @@ window.SiteModel = {
   equipe: {
     nom: "Rauzan",
     nomAccent: "Esport",                   // partie du titre affichée en doré
-    logo: "https://competitive.eva.gg/media/file/2513032528377425919/logo_large",                              // ex : "assets/logo/logo.png"
+    logo: "assets/logo/logo.png",                              // ex : "assets/logo/logo.png"
     circuit: "EVA",
     division: "Division 1",
     divisionCourte: "D1",
