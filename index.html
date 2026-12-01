@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rauzan Esport</title>
+<meta name="description" content="Rauzan Esport — équipe esport en réalité virtuelle sur le circuit compétitif EVA.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<!--
+  Structure de la page (squelette). Le contenu de chaque section est
+  généré par js/controller/app.js à partir des données de js/model/data.js.
+  👉 Pour modifier les textes, photos, logo, matchs… : js/model/data.js
+-->
+
+<!-- Éclair doré réutilisable (logo par défaut) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffe36b"/><stop offset=".55" stop-color="#f6c21a"/><stop offset="1" stop-color="#ff9d00"/></linearGradient>
+    <symbol id="b" viewBox="0 0 100 100"><path d="M62 4 22 56h24l-10 40 44-56H54z" fill="url(#g)" stroke="#fff3b0" stroke-width="2" stroke-linejoin="round"/></symbol>
+  </defs>
+</svg>
+
+<nav id="nav"></nav>
+<header class="hero band" id="top"></header>
+<main>
+  <section class="band" id="resultats"></section>
+  <section class="band flush-top" id="roster"></section>
+  <section class="band live" id="live"></section>
+  <section class="band" id="sponsors"></section>
+  <section class="band contact" id="contact"></section>
+</main>
+<footer id="footer"></footer>
+
+<!-- Ordre important : Model → Views → Controller -->
+<script src="js/model/data.js"></script>
+<script src="js/views/views.js"></script>
+<script src="js/controller/app.js"></script>
+</body>
+</html>
