@@ -38,6 +38,14 @@
     ];
   }
 
+  // Ajoute "?v=..." aux images du dossier assets pour que le navigateur
+  // affiche toujours la dernière version (même si le fichier garde le même nom)
+  const version = Date.now();
+  const frais = src => src && !/^https?:/.test(src) ? `${src}?v=${version}` : src;
+  Model.equipe.logo = frais(Model.equipe.logo);
+  Model.roster.joueurs.forEach(j => { j.photo = frais(j.photo); });
+  Model.sponsors.partenaires.forEach(p => { p.logo = frais(p.logo); });
+
   /* ---------- Rendu ---------- */
 
   function afficherEntete(equipe, stats) {
