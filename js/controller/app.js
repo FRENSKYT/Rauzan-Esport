@@ -81,6 +81,10 @@
     }, true); // "true" : capte les erreurs d'images qui ne remontent pas sinon
   }
 
-  document.addEventListener("DOMContentLoaded", afficher);
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", afficher);
+  } else {
+    afficher();
+  }
 
 })(window.SiteModel, window.SiteViews);
