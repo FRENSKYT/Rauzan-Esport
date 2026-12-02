@@ -61,7 +61,7 @@ window.SiteModel = {
       { pseudo: "FRENSKYT", role: "Capitaine", capitaine: true, photo: "assets/logo/frenskyt.jpg", reseaux: [] },
       { pseudo: "Nefusiau", role: "Joueur",                     photo: "assets/logo/nefusiau.jpg", reseaux: [] },
       { pseudo: "Kpushh",   role: "Joueur",                     photo: "assets/logo/kpushh.jpg", reseaux: [] },
-      { pseudo: "Vous inshallah", role: "Joueur",               photo: "", reseaux: [] }
+      { pseudo: "Recherche", role: "Joueur",                    photo: "", reseaux: [] }
     ]
   },
 
