@@ -58,7 +58,7 @@ window.SiteModel = {
     titre: "Le roster",
     intro: "Quatre joueurs soudés, menés par leur capitaine FRENSKYT.",
     joueurs: [
-      { pseudo: "FRENSKYT", role: "Capitaine", capitaine: true, photo: "", reseaux: [] },
+      { pseudo: "FRENSKYT", role: "Capitaine", capitaine: true, photo: "assets/logo/frenskyt.jpg", reseaux: [] },
       { pseudo: "Nefusiau", role: "Joueur",                     photo: "", reseaux: [] },
       { pseudo: "Kpushh",   role: "Joueur",                     photo: "", reseaux: [] },
       { pseudo: "Wazzzaaa", role: "Joueur",                     photo: "", reseaux: [] }
