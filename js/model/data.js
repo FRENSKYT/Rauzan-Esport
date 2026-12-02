@@ -60,8 +60,8 @@ window.SiteModel = {
     joueurs: [
       { pseudo: "FRENSKYT", role: "Capitaine", capitaine: true, photo: "assets/logo/frenskyt.jpg", reseaux: [] },
       { pseudo: "Nefusiau", role: "Joueur",                     photo: "assets/logo/nefusiau.jpg", reseaux: [] },
-      { pseudo: "Kpushh",   role: "Joueur",                     photo: "", reseaux: [] },
-      { pseudo: "Wazzzaaa", role: "Joueur",                     photo: "", reseaux: [] }
+      { pseudo: "Kpushh",   role: "Joueur",                     photo: "assets/logo/kpushh.jpg", reseaux: [] },
+      { pseudo: "Wazzzaaa", role: "Joueur",                     photo: "assets/logo/waza.jpg", reseaux: [] }
     ]
   },
 
